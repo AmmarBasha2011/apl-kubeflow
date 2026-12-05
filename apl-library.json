@@ -1,0 +1,20 @@
+{
+  "name": "kubeflow",
+  "package": "kubeflow",
+  "version": "1.0.0",
+  "title": "مكتبة kubeflow — مكتبة kubeflow للغة APL للغة APL",
+  "description": "مكتبة kubeflow للغة APL. كلمات عربية للغة APL تلف حزمة kubeflow.",
+  "entry": "kubeflow_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "kubeflow"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "kubeflow"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-kubeflow"
+}
