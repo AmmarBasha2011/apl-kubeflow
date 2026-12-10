@@ -3,7 +3,7 @@
  "package": "kubeflow",
  "version": "1.0.0",
  "title": "مكتبة kubeflow للغة APL",
- "description": "مكتبة kubeflow للغة APL. كلمات عربية للغة APL تلف حزمة kubeflow.",
+ "description": "إدارة أحمال التعلّم الآلي على Kubeflow بأسماء عربية: خطوط الأنابيب وواجهاتها.",
  "entry": "kubeflow_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
